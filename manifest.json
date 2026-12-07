@@ -1,0 +1,9 @@
+{
+  "id": "spring-finder",
+  "name": "ばね選定 (SpringFinder)",
+  "version": "0.2.0",
+  "minAppVersion": "1.4.0",
+  "description": "引張・圧縮ばねの選定、実寸法ベース特性グラフ表示、およびノートへの結果挿入・コードブロック埋め込みを行うプラグイン。",
+  "author": "kudan555",
+  "isDesktopOnly": false
+}

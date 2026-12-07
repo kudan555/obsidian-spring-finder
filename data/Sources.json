@@ -1,0 +1,92 @@
+{
+  "verifiedDate": "2026-10-28",
+  "sources": {
+    "stainless": {
+      "url": "https://jp.misumi-ec.com/pdf/fa/2018/p2_391.pdf",
+      "edition": "2018カタログ",
+      "productUrl": "https://jp.misumi-ec.com/vona2/detail/110302604820/"
+    },
+    "stainless-current": {
+      "url": "https://jp.misumi-ec.com/vona2/detail/110302604820/",
+      "edition": "2026-10-27確認: UR8-45/50/60/70/80の現行値",
+      "productUrl": "https://jp.misumi-ec.com/vona2/detail/110302604820/"
+    },
+    "inner": {
+      "url": "https://jp.misumi-ec.com/pdf/fa/2018/p2_389.pdf",
+      "edition": "2018カタログ",
+      "productUrl": "https://jp.misumi-ec.com/vona2/detail/110302604640/"
+    },
+    "tension": {
+      "url": "https://jp.misumi-ec.com/pdf/fa/2018/p2_365.pdf",
+      "edition": "2018カタログ",
+      "productUrl": "https://jp.misumi-ec.com/vona2/detail/110302603670/"
+    },
+    "tension-heavy": {
+      "url": "https://jp.misumi-ec.com/pdf/fa/2018/p2_367_202108.pdf",
+      "edition": "2021年8月",
+      "productUrl": "https://jp.misumi-ec.com/vona2/detail/110302288510/"
+    },
+    "economy-278": {
+      "url": "https://jp.c.misumi-ec.com/book/MSM1_E24/pdf/0278.pdf",
+      "edition": "2024年エコノミーカタログ",
+      "productUrl": "https://jp.misumi-ec.com/vona2/detail/110310903599/"
+    },
+    "economy-282": {
+      "url": "https://jp.c.misumi-ec.com/book/MSM1_E24/pdf/0282.pdf",
+      "edition": "2024年エコノミーカタログ",
+      "productUrl": "https://jp.misumi-ec.com/vona2/detail/110311022039/"
+    },
+    "tension-econ-mid": {
+      "url": "https://jp.c.misumi-ec.com/book/MSM1_E24/pdf/0283.pdf",
+      "edition": "2024年エコノミーカタログ",
+      "productUrl": "https://jp.misumi-ec.com/vona2/detail/110311022129/"
+    },
+    "tension-econ-heavy": {
+      "url": "https://jp.c.misumi-ec.com/book/MSM1_E24/pdf/0284.pdf",
+      "edition": "2024年エコノミーカタログ",
+      "productUrl": "https://jp.misumi-ec.com/vona2/detail/110311022219/"
+    }
+  },
+  "counts": {
+    "UV": 34,
+    "UY": 95,
+    "UR": 113,
+    "UF": 115,
+    "VUR": 65,
+    "VUF": 65,
+    "VUL": 65,
+    "VUM": 65,
+    "E-GUV": 22,
+    "E-GUY": 37,
+    "E-GUR": 38,
+    "E-GUF": 41,
+    "AUY": 92,
+    "BUY": 61,
+    "AUU": 91,
+    "BUU": 60,
+    "AUS": 91,
+    "BUSS": 61,
+    "AUA": 63,
+    "AUT": 62,
+    "BUT": 40,
+    "E-GAUA": 27,
+    "E-GAWA": 30,
+    "E-GAUY": 29,
+    "E-GAWY": 43,
+    "E-GAUU": 30,
+    "E-GAWU": 33,
+    "E-GAWS": 42,
+    "E-GAUS": 34,
+    "E-GAWF": 31,
+    "E-GAWT": 30,
+    "E-GAUT": 27,
+    "AUF": 58
+  },
+  "catalogSha256": "8a104023d49dbee0bfe878156e456e330f71ada0afed92c04a3867c5e520a060",
+  "excludedModels": [
+    "E-GAWS12-40",
+    "E-GAWS12-60",
+    "E-GAWT14-60"
+  ],
+  "note": "固定長の規格のみ。資料の版は同一ではない。長さ指定・洗浄追加工・旧C型エコノミーは対象外。"
+}
